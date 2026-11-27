@@ -1,0 +1,11 @@
+{
+  "TaskName": "nirs",
+  "SamplingFrequency": 76.9231,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 27.013,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 22,
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+}

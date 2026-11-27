@@ -1,0 +1,13 @@
+# longCOVID-fNIRS-dataset: FNIRS BIDS Dataset
+
+BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+
+## Source & Attribution
+
+- **Source URL:** https://zenodo.org/records/16429865
+- **Source DOI:** 10.5281/zenodo.16429865
+- **License:** CC-BY-4.0
+
+## Ethics Approval
+
+> The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020))
