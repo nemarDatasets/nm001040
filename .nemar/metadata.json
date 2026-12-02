@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset",
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of 37 participants with 74 SNIRF recordings sampled at 25 Hz, collected to study brain function in long COVID (post-COVID-19). It is a signal-identical BIDS conversion of the original Zenodo release, prepared for open sharing under CC-BY-4.0.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous recordings with condition markers. The data are a BIDS/SNIRF conversion of a Zenodo release that supports research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,10 +44,10 @@
       "term": "post-COVID-19"
     },
     {
-      "term": "machine learning"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "SNIRF"
+      "term": "machine learning"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -91,5 +91,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1628cd4668bd14a31ac8bb58413634f5c0990ef9e20f481e4bc31947fc7015a5"
+  "methods_description": "Each participant has two continuous fNIRS recordings of about 27 s with 44 channels (oxygenated and deoxygenated hemoglobin concentration plus auxiliary channels; 10 sources, 8 detectors). Condition markers are stored in events files. The source Zenodo files were converted to BIDS-NIRS SNIRF without additional filtering or resampling.",
+  "source_hash": "0ed2f72bc50e31e6e6f7258862378bfb7ee71e31335d689ace6671e5bd5a89fe"
 }
