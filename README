@@ -2,6 +2,11 @@
 
 BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
 
+
+## Citation and contact
+
+Morales-Cervantes, Antony, Herrera, Victor, Zamora-Mendoza, Blanca Noemí, Flores-Ramírez, Rogelio, López-Cano, Aaron A., Guevara, Edgar. "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset". https://zenodo.org/records/16429865. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://zenodo.org/records/16429865
@@ -11,3 +16,12 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.
 ## Ethics Approval
 
 > The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020))
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020)).
+
+## At a glance
+
+- 37 participant(s); 74 SNIRF recording(s); task(s): nirs; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).

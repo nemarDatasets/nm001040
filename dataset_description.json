@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Morales-Cervantes, Antony",
     "Herrera, Victor",
@@ -22,7 +22,7 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/16429865",
-      "DOI": "doi:10.5281/zenodo.16429865"
+      "DOI": "10.5281/zenodo.16429865"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
