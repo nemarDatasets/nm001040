@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset",
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of 37 participants with 74 SNIRF recordings sampled at 25 Hz, collected to study brain function in long COVID (post-COVID-19). It is a signal-identical BIDS conversion of the original Zenodo release, prepared for open sharing under CC-BY-4.0.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Morales-Cervantes, Antony": {
       "orcid": "0000-0003-3669-2638"
@@ -14,11 +18,43 @@
     "Flores-Ramírez, Rogelio": {
       "orcid": "0000-0003-2263-6280"
     },
-    "López-Cano, Aaron A.": {},
+    "López-Cano, Aaron A.": {
+      "orcid": "0009-0003-9772-4282",
+      "affiliations": [
+        {
+          "name": "Coordinación para la Innovación y Aplicación de la Ciencia y la Tecnología—CIACYT, Universidad Autónoma de San Luis Potosí, Sierra Leona 550, San Luis Potosí 78120, San Luis Potosí, Mexico"
+        },
+        {
+          "name": "Faculty of Science, Universidad Autónoma de San Luis Potosí, Av. Chapultepec 1570, San Luis Potosí 78295, San Luis Potosí, Mexico"
+        }
+      ]
+    },
     "Guevara, Edgar": {
       "orcid": "0000-0002-2313-2810"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "long COVID"
+    },
+    {
+      "term": "post-COVID-19"
+    },
+    {
+      "term": "machine learning"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.16429865",
@@ -41,14 +77,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "47.01 MB (75 files)"
   ],
@@ -58,26 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset on long COVID, converted from a Zenodo deposit for open release on NEMAR. Data were collected under approval from the State Research Ethics Committee in Health of San Luis Potosí, Mexico, with informed consent from all participants. The dataset supports analysis of hemodynamic brain activity in individuals with post-COVID conditions, including machine learning approaches.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "long COVID"
-    },
-    {
-      "term": "post-COVID condition"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "hemodynamics"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "476e43466b30685d5eebb0c2997a64ffb6cdee01043c4f808201a994479c493d"
+  "source_hash": "1628cd4668bd14a31ac8bb58413634f5c0990ef9e20f481e4bc31947fc7015a5"
 }
