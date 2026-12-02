@@ -1,27 +1,45 @@
 # longCOVID-fNIRS-dataset: FNIRS BIDS Dataset
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
 
+Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants — 28 healthy controls (`sub-CTL001` through `sub-CTL028`) and 9 post-COVID-19 / long-COVID participants (`sub-LC001` through `sub-LC009`) — released on Zenodo (`doi:10.5281/zenodo.16429865`) with Morales-Cervantes et al. (2025, *Machine Learning and Knowledge Extraction* 7(4):129, doi:10.3390/make7040129).
+
+Each participant has 2 short continuous recordings (`run-01`, `run-02`; 27.01-27.04 s each) storing 44 hemoglobin/auxiliary channels (`NIRSCWHBO`, `NIRSCWHBR`, `MISC`; 10 sources, 8 detectors) together with condition markers (`cond_2`, `cond_3`) in `*_events.tsv`.
+
+## Source and license
+
+- Source record: https://zenodo.org/records/16429865 (`doi:10.5281/zenodo.16429865`)
+- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
+- Primary publication: Morales-Cervantes A, Herrera V, Zamora-Mendoza BN, Flores-Ramírez R, López-Cano AA, Guevara E. *Exploring New Horizons: fNIRS and Machine Learning in Understanding PostCOVID-19.* Machine Learning and Knowledge Extraction (2025), 7(4):129, https://doi.org/10.3390/make7040129
+
+## Contents
+
+- Participants: 37 (28 controls `sub-CTL*`, 9 long-COVID `sub-LC*`; `participants.tsv` lists `participant_id`).
+- Recordings: 74 SNIRF recordings (`nirs/`, 2 runs per participant, `task-nirs`), totaling 0.556 h (27.01-27.04 s per recording).
+- Sampling rates: 25.0 Hz, 50.0 Hz, and 76.9231 Hz across recordings (preserved as stored in the source files).
+- Channels and optodes: 44 channels per recording (`NIRSCWHBO`, `NIRSCWHBR` in `M`, plus `MISC`; 10 sources `S1`-`S10`, 8 detectors `D1`-`D8`; `wavelength_nominal` = `n/a`).
+- Events: 74 `*_events.tsv` files with stimulus/condition markers (`cond_2`, `cond_3`).
+
+## Conversion
+
+The fNIRS recordings from Zenodo record 16429865 (`doi:10.5281/zenodo.16429865`) were converted into BIDS-NIRS SNIRF format (`sub-*/nirs/`) without additional filtering, resampling, or modifying the source hemoglobin/auxiliary arrays. Condition triggers from the source files were exported to `*_events.tsv`.
+
+## Known limitations
+
+- Signal representation: the source Zenodo release provides preprocessed oxygenated/deoxygenated hemoglobin concentration time series (`NIRSCWHBO`, `NIRSCWHBR`) rather than raw optical intensities; `DatasetType` is kept as `raw` for BIDS-NIRS compatibility with the original deposit.
+- Optode coordinates in `*_optodes.tsv` are `n/a` (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`) because the source files do not store 3-D optode positions.
+- Acquisition device manufacturer/model metadata and per-participant demographics are not stored in the BIDS sidecars or `participants.tsv` (cohort details are in doi:10.3390/make7040129).
+
+## Ethics
+
+> The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki.
+
+Source: `morales-cervantes/longCOVID-fNIRS-dataset` repository README and Morales-Cervantes et al. (2025), *Machine Learning and Knowledge Extraction* 7(4):129, https://doi.org/10.3390/make7040129.
 
 ## Citation and contact
 
-Morales-Cervantes, Antony, Herrera, Victor, Zamora-Mendoza, Blanca Noemí, Flores-Ramírez, Rogelio, López-Cano, Aaron A., Guevara, Edgar. "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset". https://zenodo.org/records/16429865. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source & Attribution
-
-- **Source URL:** https://zenodo.org/records/16429865
-- **Source DOI:** 10.5281/zenodo.16429865
-- **License:** CC-BY-4.0
-
-## Ethics Approval
-
-> The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020))
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020)).
+Antony Morales-Cervantes, Victor Herrera, Blanca Noemí Zamora-Mendoza, Rogelio Flores-Ramírez, Aaron A. López-Cano, Edgar Guevara. "longCOVID-fNIRS-dataset". Zenodo, https://zenodo.org/records/16429865 (`doi:10.5281/zenodo.16429865`), and *Machine Learning and Knowledge Extraction* (2025), https://doi.org/10.3390/make7040129.
 
 ## At a glance
 
-- 37 participant(s); 74 SNIRF recording(s); task(s): nirs; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
+- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 44 channels (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is signal-identical; details in Conversion above).
