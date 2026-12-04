@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous recordings with condition markers. The data are a BIDS/SNIRF conversion of a Zenodo release that supports research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants: 28 healthy controls and 9 people with post-COVID-19 (long COVID) condition. Each participant has two short continuous recordings, stored in BIDS-NIRS SNIRF format, with oxygenated and deoxygenated hemoglobin channels and condition markers. The dataset supports research into neurophysiological correlates of post-COVID-19 and machine learning classification approaches.",
+  "methods_description": "fNIRS recordings from the source Zenodo release were converted to BIDS-NIRS SNIRF format without additional filtering or resampling. Each recording is about 27 s long and has 44 channels (HbO, HbR, MISC) from 10 sources and 8 detectors. Sampling rates are 25, 50 and 76.9 Hz. Condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,9 +51,7 @@
       "term": "machine learning"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -91,6 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Each participant has two continuous fNIRS recordings of about 27 s with 44 channels (oxygenated and deoxygenated hemoglobin concentration plus auxiliary channels; 10 sources, 8 detectors). Condition markers are stored in events files. The source Zenodo files were converted to BIDS-NIRS SNIRF without additional filtering or resampling.",
-  "source_hash": "0ed2f72bc50e31e6e6f7258862378bfb7ee71e31335d689ace6671e5bd5a89fe"
+  "source_hash": "d1e907377c6d85493a395cb77a17f171b6e51e813c7fc7a4e44ea7aab8695eef"
 }
