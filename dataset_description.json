@@ -1,9 +1,9 @@
 {
-  "Name": "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset",
+  "Name": "longCOVID-fNIRS-dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Morales-Cervantes, Antony",
     "Herrera, Victor",
@@ -22,7 +22,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/16429865",
-      "DOI": "10.5281/zenodo.16429865"
+      "DOI": "10.5281/zenodo.16429865",
+      "Version": "2"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

@@ -1,4 +1,4 @@
-# longCOVID-fNIRS-dataset: FNIRS BIDS Dataset
+# longCOVID-fNIRS-dataset
 
 ## What this dataset is
 
@@ -43,3 +43,8 @@ Antony Morales-Cervantes, Victor Herrera, Blanca Noemí Zamora-Mendoza, Rogelio 
 ## At a glance
 
 - 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 44 channels (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is signal-identical; details in Conversion above).
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (SLP/08-2020). All participants provided informed consent in accordance with the Declaration of Helsinki. (repo_readme:morales-cervantes/longCOVID-fNIRS-dataset + mdpi:10.3390/make7040129 (State Research Ethics Committee in Health of San Luis Potosi SLP/08-2020)).

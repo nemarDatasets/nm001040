@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "longCOVID-fNIRS-dataset: FNIRS BIDS Dataset",
+  "title": "longCOVID-fNIRS-dataset",
   "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous recordings with condition markers. The data are a BIDS/SNIRF conversion of a Zenodo release that supports research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
