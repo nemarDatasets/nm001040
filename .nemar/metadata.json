@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings with 44 channels (HbO, HbR, auxiliary) and condition markers, converted to BIDS-NIRS SNIRF format. The data support research on cortical hemodynamic differences associated with post-COVID-19 conditions and machine-learning classification.",
-  "methods_description": "fNIRS recordings of oxygenated and deoxygenated hemoglobin concentration (10 sources, 8 detectors, 44 channels) were acquired at 25, 50, or 76.9 Hz, with two runs of about 27 s per participant and condition triggers exported to events files. Source Zenodo files were converted to SNIRF without additional filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 individuals with post-COVID-19 (long COVID) condition. Each participant contributed two short continuous recordings with condition markers, stored in BIDS-NIRS SNIRF format. The data support research on fNIRS biomarkers and machine-learning classification of post-COVID-19 conditions.",
+  "methods_description": "Preprocessed oxygenated and deoxygenated hemoglobin concentration time series were recorded with 10 sources and 8 detectors (44 channels including auxiliary) in two runs of about 27 s per participant. Sampling rates varied between 25, 50 and 76.9 Hz. Source files from Zenodo were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "long COVID"
     },
     {
-      "term": "post-COVID-19"
+      "term": "post-COVID-19 condition"
     },
     {
       "term": "hemoglobin concentration"
@@ -87,10 +87,12 @@
     "47.01 MB (75 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9ff85f9503a39ccbfe7374a337fa3fb6904832ae9f35b80c5bd0b3e36c05d41f"
+  "source_hash": "f9ffa2af0ae7c27e8e33f5102a6607c78ade3b485fad1f383c96ce5edb59fd5e"
 }
