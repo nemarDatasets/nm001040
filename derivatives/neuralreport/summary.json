@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "longCOVID-fNIRS-dataset",
+  "modality": "nirs",
+  "n_subjects": 37,
+  "n_recordings": 74,
+  "recording_hours": 0.555759
+}

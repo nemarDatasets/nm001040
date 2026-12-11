@@ -42,7 +42,7 @@ Antony Morales-Cervantes, Victor Herrera, Blanca Noemí Zamora-Mendoza, Rogelio 
 
 ## At a glance
 
-- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 44 channels (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is signal-identical; details in Conversion above).
+- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 44 channels (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is preserving BIDS structure; details in Conversion above).
 
 ## Licence and ethics status (2026-12-04)
 
