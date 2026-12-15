@@ -1,2 +1,5 @@
+1.0.2 2026-12-15
+  - Remediation: Name kept verbatim as upstream Zenodo title 'longCOVID-fNIRS-dataset'; EthicsApprovals replaced with verbatim Institutional Review Board Statement from Morales-Cervantes et al. 2025 (doi:10.3390/make7040129); SourceDatasets pinned to Zenodo version 2 (10.5281/zenodo.16429865); regenerated derivatives/neuralreport/.
+
 1.0.1 2026-12-11
   - Curated BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
