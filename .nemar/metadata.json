@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 individuals with post-COVID-19 (long COVID) condition. Each participant contributed two short continuous recordings with condition markers, stored in BIDS-NIRS SNIRF format. The data support research on fNIRS biomarkers and machine-learning classification of post-COVID-19 conditions.",
-  "methods_description": "Preprocessed oxygenated and deoxygenated hemoglobin concentration time series were recorded with 10 sources and 8 detectors (44 channels including auxiliary) in two runs of about 27 s per participant. Sampling rates varied between 25, 50 and 76.9 Hz. Source files from Zenodo were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants: 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings of oxygenated and deoxygenated hemoglobin signals with condition markers. The data were converted to BIDS-NIRS SNIRF format from a Zenodo release that supports machine-learning analysis of post-COVID-19 effects.",
+  "methods_description": "Preprocessed HbO/HbR concentration time series (44 channels, 10 sources, 8 detectors) were recorded in two runs of about 27 s each at sampling rates of 25 to 76.9 Hz. They were converted to SNIRF without additional filtering or resampling. Condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
       "term": "long COVID"
     },
     {
-      "term": "post-COVID-19 condition"
+      "term": "post-COVID-19"
     },
     {
       "term": "hemoglobin concentration"
@@ -84,7 +84,7 @@
     "nirs"
   ],
   "sizes": [
-    "47.01 MB (75 files)"
+    "94.30 MB (149 files)"
   ],
   "formats": [
     ".html",
@@ -94,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f9ffa2af0ae7c27e8e33f5102a6607c78ade3b485fad1f383c96ce5edb59fd5e"
+  "source_hash": "6231edf1d6db403cde2650709d5e31aa7a7eba8f0e650297d7513e69badb4bec"
 }
