@@ -1,4 +1,4 @@
-# longCOVID-fNIRS-dataset
+# longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)
 
 ## What this dataset is
 
@@ -17,7 +17,7 @@ Each participant has 2 short continuous recordings (`run-01`, `run-02`; 27.01-27
 - Participants: 37 (28 controls `sub-CTL*`, 9 long-COVID `sub-LC*`; `participants.tsv` lists `participant_id`).
 - Recordings: 74 SNIRF recordings (`nirs/`, 2 runs per participant, `task-nirs`), totaling 0.556 h (27.01-27.04 s per recording).
 - Sampling rates: 25.0 Hz, 50.0 Hz, and 76.9231 Hz across recordings (preserved as stored in the source files).
-- Channels and optodes: 44 channels per recording (`NIRSCWHBO`, `NIRSCWHBR` in `M`, plus `MISC`; 10 sources `S1`-`S10`, 8 detectors `D1`-`D8`; `wavelength_nominal` = `n/a`).
+- Channels and optodes: 66 channels (22 HbO, 22 HbR, and 22 MISC auxiliary channels) per recording (`NIRSCWHBO`, `NIRSCWHBR` in `M`, plus `MISC`; 10 sources `S1`-`S10`, 8 detectors `D1`-`D8`; `wavelength_nominal` = `n/a`).
 - Events: 74 `*_events.tsv` files with stimulus/condition markers (`cond_2`, `cond_3`).
 
 ## Conversion
@@ -42,7 +42,7 @@ Antony Morales-Cervantes, Victor Herrera, Blanca Noemí Zamora-Mendoza, Rogelio 
 
 ## At a glance
 
-- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 44 channels (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is preserving BIDS structure; details in Conversion above).
+- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 66 channels (22 HbO, 22 HbR, and 22 MISC auxiliary channels) (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is preserving BIDS structure; details in Conversion above).
 
 ## Licence and ethics status (2026-12-15)
 
