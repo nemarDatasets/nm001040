@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings with oxygenated and deoxygenated hemoglobin channels and condition markers. The data support investigation of fNIRS combined with machine learning for understanding post-COVID-19 conditions.",
-  "methods_description": "Each participant completed two short continuous fNIRS recordings (about 27 s each) using 10 sources and 8 detectors. Channels hold preprocessed HbO and HbR concentrations plus auxiliary channels, with condition markers exported to events files. The source Zenodo files were converted to BIDS SNIRF format without additional filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous runs with oxygenated and deoxygenated hemoglobin channels plus auxiliary channels and condition markers. The data were converted to BIDS-NIRS SNIRF format from a Zenodo release and support machine learning analyses of post-COVID-19 effects.",
+  "methods_description": "Preprocessed HbO and HbR concentration time series were recorded with 10 sources and 8 detectors (66 channels including 22 auxiliary MISC channels) in two runs of about 27 s per participant. The source Zenodo files were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -95,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e0323040cfc128bad76431e6fe82fd027bd59468833b72cb08c7d8bc3cd48bf5"
+  "source_hash": "bb66f354c39146dc2b4abb90d08e567ba95f450895c40ec4d7b5705f41acb344"
 }
