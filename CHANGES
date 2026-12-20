@@ -1,3 +1,8 @@
+1.0.3	2026-12-20
+  - Expanded dataset Name to 56 chars (longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)) and aligned README H1.
+  - Updated README channel description to 66 channels per recording (22 HbO, 22 HbR, and 22 MISC auxiliary channels) matching channels.tsv.
+  - Wrote official CC-BY-4.0 LICENSE text matching dataset_description.json.
+
 1.0.2 2026-12-15
   - Remediation: Name kept verbatim as upstream Zenodo title 'longCOVID-fNIRS-dataset'; EthicsApprovals replaced with verbatim Institutional Review Board Statement from Morales-Cervantes et al. 2025 (doi:10.3390/make7040129); SourceDatasets pinned to Zenodo version 2 (10.5281/zenodo.16429865); regenerated derivatives/neuralreport/.
 
