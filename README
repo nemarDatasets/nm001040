@@ -4,7 +4,7 @@
 
 Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants — 28 healthy controls (`sub-CTL001` through `sub-CTL028`) and 9 post-COVID-19 / long-COVID participants (`sub-LC001` through `sub-LC009`) — released on Zenodo (`doi:10.5281/zenodo.16429865`) with Morales-Cervantes et al. (2025, *Machine Learning and Knowledge Extraction* 7(4):129, doi:10.3390/make7040129).
 
-Each participant has 2 short continuous recordings (`run-01`, `run-02`; 27.01-27.04 s each) storing 44 hemoglobin/auxiliary channels (`NIRSCWHBO`, `NIRSCWHBR`, `MISC`; 10 sources, 8 detectors) together with condition markers (`cond_2`, `cond_3`) in `*_events.tsv`.
+Each participant has 2 short continuous recordings (`run-01`, `run-02`; 27.01-27.04 s each) storing 66 channels (44 hemoglobin channels `NIRSCWHBO`/`NIRSCWHBR` plus 22 `MISC` auxiliary channels; 10 sources, 8 detectors) together with condition markers (`cond_2`, `cond_3`) in `*_events.tsv`.
 
 ## Source and license
 
@@ -16,9 +16,35 @@ Each participant has 2 short continuous recordings (`run-01`, `run-02`; 27.01-27
 
 - Participants: 37 (28 controls `sub-CTL*`, 9 long-COVID `sub-LC*`; `participants.tsv` lists `participant_id`).
 - Recordings: 74 SNIRF recordings (`nirs/`, 2 runs per participant, `task-nirs`), totaling 0.556 h (27.01-27.04 s per recording).
-- Sampling rates: 25.0 Hz, 50.0 Hz, and 76.9231 Hz across recordings (preserved as stored in the source files).
+- Sampling rates: 25.0 Hz, 50.0 Hz, and 76.92 Hz (76.9231 Hz) across recordings (preserved as stored in the source files).
 - Channels and optodes: 66 channels (22 HbO, 22 HbR, and 22 MISC auxiliary channels) per recording (`NIRSCWHBO`, `NIRSCWHBR` in `M`, plus `MISC`; 10 sources `S1`-`S10`, 8 detectors `D1`-`D8`; `wavelength_nominal` = `n/a`).
 - Events: 74 `*_events.tsv` files with stimulus/condition markers (`cond_2`, `cond_3`).
+
+## Directory layout
+
+```
+.
+├── README
+├── CHANGES
+├── LICENSE
+├── dataset_description.json
+├── participants.tsv
+├── derivatives/
+│   └── neuralreport/          # NeuralReport QC (README.md, summary.json, report.html, dataset_description.json)
+├── sub-CTL001/ ... sub-CTL028/   # 28 healthy controls
+├── sub-LC001/ ... sub-LC009/     # 9 long-COVID participants
+│   └── nirs/
+│       ├── sub-<ID>_coordsystem.json
+│       ├── sub-<ID>_optodes.tsv
+│       ├── sub-<ID>_task-nirs_run-01_nirs.snirf
+│       ├── sub-<ID>_task-nirs_run-01_nirs.json
+│       ├── sub-<ID>_task-nirs_run-01_channels.tsv
+│       ├── sub-<ID>_task-nirs_run-01_events.tsv
+│       ├── sub-<ID>_task-nirs_run-01_events.json
+│       └── (the same five run-02 files)
+```
+
+Each `sub-<ID>/nirs/` folder holds two runs (`run-01`, `run-02`), so there are 74 `.snirf` recordings in total.
 
 ## Conversion
 
@@ -42,7 +68,7 @@ Antony Morales-Cervantes, Victor Herrera, Blanca Noemí Zamora-Mendoza, Rogelio 
 
 ## At a glance
 
-- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 66 channels (22 HbO, 22 HbR, and 22 MISC auxiliary channels) (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0-76.9231 Hz; 0.556 h total; task(s): nirs (conversion is preserving BIDS structure; details in Conversion above).
+- 37 participant(s) (28 controls, 9 long-COVID); 74 SNIRF recording(s); 66 channels (22 HbO, 22 HbR, and 22 MISC auxiliary channels) (HbO/HbR/MISC; 10 sources, 8 detectors) at 25.0 Hz, 50.0 Hz, and 76.92 Hz (76.9231 Hz); 0.556 h total; task: nirs (see Conversion above for how the files were produced).
 
 ## Licence and ethics status (2026-12-15)
 

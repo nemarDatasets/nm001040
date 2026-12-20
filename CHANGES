@@ -1,10 +1,16 @@
+1.0.4	2026-12-20
+  - README: added Directory layout section matching the files on disk (sub-CTL001..028, sub-LC001..009, nirs/ per-run files, root and derivatives/neuralreport/).
+  - README: sampling rates stated as 25.0 Hz, 50.0 Hz, and 76.92 Hz (76.9231 Hz); channel count corrected to 66 (44 hemoglobin + 22 MISC) in the description and at-a-glance sections.
+  - README: removed stale conversion-status fragment from the at-a-glance line.
+  - Version bumped to 1.0.4 in dataset_description.json.
+
 1.0.3	2026-12-20
   - Expanded dataset Name to 56 chars (longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)) and aligned README H1.
   - Updated README channel description to 66 channels per recording (22 HbO, 22 HbR, and 22 MISC auxiliary channels) matching channels.tsv.
   - Wrote official CC-BY-4.0 LICENSE text matching dataset_description.json.
 
-1.0.2 2026-12-15
+1.0.2	2026-12-15
   - Remediation: Name kept verbatim as upstream Zenodo title 'longCOVID-fNIRS-dataset'; EthicsApprovals replaced with verbatim Institutional Review Board Statement from Morales-Cervantes et al. 2025 (doi:10.3390/make7040129); SourceDatasets pinned to Zenodo version 2 (10.5281/zenodo.16429865); regenerated derivatives/neuralreport/.
 
-1.0.1 2026-12-11
+1.0.1	2026-12-11
   - Curated BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
