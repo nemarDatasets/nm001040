@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous runs with oxygenated and deoxygenated hemoglobin channels plus auxiliary channels and condition markers. The data were converted to BIDS-NIRS SNIRF format from a Zenodo release and support machine learning analyses of post-COVID-19 effects.",
-  "methods_description": "Preprocessed HbO, HbR, and total hemoglobin (HbT) concentration time series were recorded with 10 sources and 8 detectors (66 channels: 22 HbO [NIRSCWHBO], 22 HbR [NIRSCWHBR], and 22 total hemoglobin HbT channels [*_hbt, typed as MISC in *_channels.tsv]) in two runs of about 27 s per participant. The source Zenodo files were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings with 66 channels (HbO, HbR, HbT) and condition markers. The data are BIDS-NIRS conversions of a Zenodo release and support research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
+  "methods_description": "Preprocessed hemoglobin concentration time series (22 HbO, 22 HbR and 22 HbT channels; 10 sources, 8 detectors) were recorded in two runs of about 27 s per participant at sampling rates of 25, 50 or 76.92 Hz. The source Zenodo files were converted to BIDS-NIRS SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bb66f354c39146dc2b4abb90d08e567ba95f450895c40ec4d7b5705f41acb344"
+  "source_hash": "9efafdecc817fa34318ac3e0855654610eac655fb2024965da85ef74787eab97"
 }
