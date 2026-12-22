@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings with 66 channels (HbO, HbR, HbT) and condition markers. The data are BIDS-NIRS conversions of a Zenodo release and support research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
-  "methods_description": "Preprocessed hemoglobin concentration time series (22 HbO, 22 HbR and 22 HbT channels; 10 sources, 8 detectors) were recorded in two runs of about 27 s per participant at sampling rates of 25, 50 or 76.92 Hz. The source Zenodo files were converted to BIDS-NIRS SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant has two short continuous recordings with 66 channels (HbO, HbR, HbT) and condition markers. The data were converted to BIDS-NIRS from a Zenodo release and support research on fNIRS and machine learning for characterizing post-COVID-19 conditions.",
+  "methods_description": "Preprocessed hemoglobin concentration time series (22 HbO, 22 HbR, 22 HbT channels; 10 sources, 8 detectors) were recorded in two runs per participant of about 27 s each, at sampling rates of 25, 50, or 76.92 Hz. Source files were converted to SNIRF in BIDS-NIRS format without additional filtering or resampling, and condition triggers were exported to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,21 +39,24 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "long COVID"
     },
     {
-      "term": "post-COVID-19"
+      "term": "COVID-19",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
     },
     {
       "term": "hemoglobin concentration"
     },
     {
       "term": "machine learning"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,7 +87,7 @@
     "nirs"
   ],
   "sizes": [
-    "94.30 MB (149 files)"
+    "47.30 MB (75 files)"
   ],
   "formats": [
     ".html",
@@ -94,5 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9efafdecc817fa34318ac3e0855654610eac655fb2024965da85ef74787eab97"
+  "source_hash": "1c93bb13c2e9445d7ac10602028de8cf60d9c9dc32b667da184f251600d3ffa0"
 }
