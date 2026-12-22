@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "longCOVID-fNIRS-dataset (Morales-Cervantes et al., 2025)",
   "description": "Functional near-infrared spectroscopy (fNIRS) recordings of hemoglobin concentration from 37 participants, comprising 28 healthy controls and 9 post-COVID-19 (long-COVID) participants. Each participant contributed two short continuous runs with oxygenated and deoxygenated hemoglobin channels plus auxiliary channels and condition markers. The data were converted to BIDS-NIRS SNIRF format from a Zenodo release and support machine learning analyses of post-COVID-19 effects.",
-  "methods_description": "Preprocessed HbO and HbR concentration time series were recorded with 10 sources and 8 detectors (66 channels including 22 auxiliary MISC channels) in two runs of about 27 s per participant. The source Zenodo files were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
+  "methods_description": "Preprocessed HbO, HbR, and total hemoglobin (HbT) concentration time series were recorded with 10 sources and 8 detectors (66 channels: 22 HbO [NIRSCWHBO], 22 HbR [NIRSCWHBR], and 22 total hemoglobin HbT channels [*_hbt, typed as MISC in *_channels.tsv]) in two runs of about 27 s per participant. The source Zenodo files were converted to SNIRF without additional filtering or resampling, and condition triggers were exported to events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

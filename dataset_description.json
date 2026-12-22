@@ -3,17 +3,17 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "Authors": [
     "Morales-Cervantes, Antony",
     "Herrera, Victor",
-    "Zamora-Mendoza, Blanca Noem\u00ed",
-    "Flores-Ram\u00edrez, Rogelio",
-    "L\u00f3pez-Cano, Aaron A.",
+    "Zamora-Mendoza, Blanca Noemí",
+    "Flores-Ramírez, Rogelio",
+    "López-Cano, Aaron A.",
     "Guevara, Edgar"
   ],
   "EthicsApprovals": [
-    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the State Research Ethics Committee in Health of San Luis Potos\u00ed, Mexico (protocol code SLP/08-2020 and date of approval: 4 July 2022)."
+    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the State Research Ethics Committee in Health of San Luis Potosí, Mexico (protocol code SLP/08-2020 and date of approval: 4 July 2022)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/16429865",

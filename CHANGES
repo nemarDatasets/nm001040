@@ -1,3 +1,7 @@
+1.0.5	2026-12-22
+  - README and .nemar/metadata.json: explicitly documented that the 22 MISC channels in all 74 *_channels.tsv files store total hemoglobin (HbT, S*_D* hbt) alongside 22 HbO (NIRSCWHBO) and 22 HbR (NIRSCWHBR) channels.
+  - Verified official CC-BY-4.0 LICENSE and bumped Version to 1.0.5.
+
 1.0.4	2026-12-20
   - README: added Directory layout section matching the files on disk (sub-CTL001..028, sub-LC001..009, nirs/ per-run files, root and derivatives/neuralreport/).
   - README: sampling rates stated as 25.0 Hz, 50.0 Hz, and 76.92 Hz (76.9231 Hz); channel count corrected to 66 (44 hemoglobin + 22 MISC) in the description and at-a-glance sections.
